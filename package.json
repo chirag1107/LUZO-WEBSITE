@@ -1,0 +1,10 @@
+{
+  "name": "luzo-web",
+  "version": "1.0.0",
+  "description": "Root orchestration for Luzo Straw Hats Chronicles fullstack application",
+  "scripts": {
+    "setup": "npm install --prefix backend",
+    "start": "npm start --prefix backend"
+  },
+  "private": true
+}

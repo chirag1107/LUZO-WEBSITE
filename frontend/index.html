@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Luzo | Zoro & Luffy Chronicles</title>
+  <meta name="description" content="An interactive, smooth-scrolling visual chronicle showcasing Monkey D. Luffy, Roronoa Zoro, and the Straw Hat Pirates.">
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@700;900&family=Outfit:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor Elements (Min-width: 1024px) -->
+  <div class="custom-cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="custom-cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Ambient audio control or visual indicators -->
+  <header>
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="#section-luffy" class="logo" id="logo" aria-label="Home page">
+        <span>Luzo</span>
+        <div class="logo-dot"></div>
+      </a>
+      <ul class="nav-menu">
+        <li><a href="#section-luffy" class="nav-link">Luffy</a></li>
+        <li><a href="#section-zoro" class="nav-link">Zoro</a></li>
+        <li><a href="#section-nami" class="nav-link">Nami</a></li>
+        <li><a href="#section-usopp" class="nav-link">Usopp</a></li>
+        <li><a href="#section-sanji" class="nav-link">Sanji</a></li>
+        <li><a href="#section-chopper" class="nav-link">Chopper</a></li>
+        <li><a href="#section-robin" class="nav-link">Robin</a></li>
+        <li><a href="#section-franky" class="nav-link">Franky</a></li>
+        <li><a href="#section-brook" class="nav-link">Brook</a></li>
+        <li><a href="#section-jinbe" class="nav-link">Jinbe</a></li>
+        <li><a href="#section-blast" class="nav-link">The Blast</a></li>
+        <li><a href="#section-collage" class="nav-link">Crew</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="snap-container">
+    
+    <!-- 1. Monkey D. Luffy Section (Hero) -->
+    <section id="section-luffy" class="section-wrapper" aria-labelledby="luffy-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="luffy-poster-box">
+          <div class="poster-frame">
+            <img src="assets/luffy_wanted.jpg" 
+                 alt="Wanted poster of Monkey D. Luffy Gear 5 Sun God" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 priority>
+            <div class="poster-glow luffy-glow"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag" id="luffy-tag">Emperor of the Sea</span>
+          <h1 id="luffy-title" class="text-gradient-red">MONKEY D. LUFFY</h1>
+          <p class="description-text" id="luffy-desc">
+            The captain of the Straw Hat Pirates, user of the Hito Hito no Mi Model: Nika, carrying the legacy of Joyboy. A street-level threat turned global liberator with a bounty of 3,000,000,000 Berries.
+          </p>
+          <a href="#section-zoro" class="scroll-down-btn" aria-label="Scroll down to Roronoa Zoro">
+            <span>Next: Zoro</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Roronoa Zoro Section -->
+    <section id="section-zoro" class="section-wrapper" aria-labelledby="zoro-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="zoro-poster-box">
+          <div class="poster-frame">
+            <img src="assets/zoro_wanted.jpg" 
+                 alt="Wanted poster of Roronoa Zoro Three-Sword Master" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow zoro-glow"></div>
+            
+            <!-- Glowing eye element placed over Zoro's left eye -->
+            <div class="glowing-eye" aria-hidden="true"></div>
+            
+            <!-- Dark energy tendril overlays -->
+            <div class="dark-tendril tendril-1" aria-hidden="true"></div>
+            <div class="dark-tendril tendril-2" aria-hidden="true"></div>
+            <div class="dark-tendril tendril-3" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-green" id="zoro-tag">Pirate Hunter</span>
+          <h2 id="zoro-title" class="text-gradient-green">RORONOA ZORO</h2>
+          <p class="description-text" id="zoro-desc">
+            Master of the Three-Sword Style, wielder of the legendary blades Enma, Wado Ichimonji, and Sandai Kitetsu. A swordsman driven by a promise to become the strongest, radiating dark Conqueror's Haki.
+          </p>
+          <a href="#section-nami" class="scroll-down-btn btn-green" aria-label="Scroll down to Nami">
+            <span>Next: Nami</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Nami Section -->
+    <section id="section-nami" class="section-wrapper" aria-labelledby="nami-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="nami-poster-box">
+          <div class="poster-frame">
+            <img src="assets/nami_wanted.jpg" 
+                 alt="Wanted poster of Nami Cat Burglar" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow nami-glow"></div>
+            
+            <!-- Weather elements for Nami -->
+            <div class="weather-element wind-swirl swirl-1" aria-hidden="true"></div>
+            <div class="weather-element wind-swirl swirl-2" aria-hidden="true"></div>
+            <div class="weather-element lightning-strike strike-1" aria-hidden="true"></div>
+            <div class="weather-element lightning-strike strike-2" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-orange" id="nami-tag">Cat Burglar</span>
+          <h2 id="nami-title" class="text-gradient-orange">NAMI</h2>
+          <p class="description-text" id="nami-desc">
+            The brilliant navigator of the Straw Hat Pirates, possessing unmatched cartography skills and weather control with her Clima-Tact. Carrying a bounty of 366,000,000 Berries.
+          </p>
+          <a href="#section-usopp" class="scroll-down-btn btn-orange" aria-label="Scroll down to God Usopp">
+            <span>Next: Usopp</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. God Usopp Section -->
+    <section id="section-usopp" class="section-wrapper" aria-labelledby="usopp-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="usopp-poster-box">
+          <div class="poster-frame">
+            <img src="assets/usopp_wanted.jpg" 
+                 alt="Wanted poster of God Usopp Sniper King" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow usopp-glow"></div>
+            
+            <!-- Sniper Crosshair elements for Usopp -->
+            <div class="sniper-crosshair" aria-hidden="true"></div>
+            <div class="sparkle sparkle-1" aria-hidden="true"></div>
+            <div class="sparkle sparkle-2" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-yellow" id="usopp-tag">God Usopp</span>
+          <h2 id="usopp-title" class="text-gradient-yellow">GOD USOPP</h2>
+          <p class="description-text" id="usopp-desc">
+            The sniper of the crew, a master of deception and slingshot weaponry, wielder of the Kuro Kabuto. The legendary 'Sogeking' with a bounty of 500,000,000 Berries.
+          </p>
+          <a href="#section-sanji" class="scroll-down-btn btn-yellow" aria-label="Scroll down to Vinsmoke Sanji">
+            <span>Next: Sanji</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Vinsmoke Sanji Section -->
+    <section id="section-sanji" class="section-wrapper" aria-labelledby="sanji-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="sanji-poster-box">
+          <div class="poster-frame">
+            <img src="assets/sanji_wanted.jpg" 
+                 alt="Wanted poster of Vinsmoke Sanji Black Leg" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow sanji-glow"></div>
+            
+            <!-- Flame elements for Sanji -->
+            <div class="flame-particle flame-1" aria-hidden="true"></div>
+            <div class="flame-particle flame-2" aria-hidden="true"></div>
+            <div class="flame-particle flame-3" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-gold" id="sanji-tag">Black Leg</span>
+          <h2 id="sanji-title" class="text-gradient-gold">VINSMOKE SANJI</h2>
+          <p class="description-text" id="sanji-desc">
+            The master cook of the Straw Hats, developer of the flame-clad Diable Jambe and Ifrit Jambe. A prince of the Germa Kingdom who fights using only his legs, carrying a bounty of 1,032,000,000 Berries.
+          </p>
+          <a href="#section-chopper" class="scroll-down-btn btn-gold" aria-label="Scroll down to Tony Tony Chopper">
+            <span>Next: Chopper</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Tony Tony Chopper Section -->
+    <section id="section-chopper" class="section-wrapper" aria-labelledby="chopper-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="chopper-poster-box">
+          <div class="poster-frame">
+            <img src="assets/chopper_wanted.jpg" 
+                 alt="Wanted poster of Tony Tony Chopper Cotton Candy Lover" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow chopper-glow"></div>
+            
+            <!-- Sakura floating petals for Chopper -->
+            <div class="sakura-petal petal-1" aria-hidden="true"></div>
+            <div class="sakura-petal petal-2" aria-hidden="true"></div>
+            <div class="sakura-petal petal-3" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-pink" id="chopper-tag">Cotton Candy Lover</span>
+          <h2 id="chopper-title" class="text-gradient-pink">TONY TONY CHOPPER</h2>
+          <p class="description-text" id="chopper-desc">
+            The doctor of the crew, a blue-nosed reindeer who ate the Hito Hito no Mi. He manipulates his forms via Rumble Balls, including the massive Monster Point, and has a bounty of 1,000 Berries.
+          </p>
+          <a href="#section-robin" class="scroll-down-btn btn-pink" aria-label="Scroll down to Nico Robin">
+            <span>Next: Robin</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Nico Robin Section -->
+    <section id="section-robin" class="section-wrapper" aria-labelledby="robin-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="robin-poster-box">
+          <div class="poster-frame">
+            <img src="assets/7.jpg" 
+                 alt="Wanted poster of Nico Robin Devil Child" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow robin-glow"></div>
+            
+            <!-- Hana Hana petals for Robin -->
+            <div class="hana-petal petal-1" aria-hidden="true"></div>
+            <div class="hana-petal petal-2" aria-hidden="true"></div>
+            <div class="hana-petal petal-3" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-purple" id="robin-tag">Devil Child</span>
+          <h2 id="robin-title" class="text-gradient-purple">NICO ROBIN</h2>
+          <p class="description-text" id="robin-desc">
+            The archaeologist of the Straw Hat Pirates and sole survivor of Ohara. Wielder of the Hana Hana no Mi, capable of blooming limbs on any surface, carrying a bounty of 930,000,000 Berries.
+          </p>
+          <a href="#section-franky" class="scroll-down-btn btn-purple" aria-label="Scroll down to Franky">
+            <span>Next: Franky</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Franky Section -->
+    <section id="section-franky" class="section-wrapper" aria-labelledby="franky-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="franky-poster-box">
+          <div class="poster-frame">
+            <img src="assets/8.jpg" 
+                 alt="Wanted poster of Franky Iron Man" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow franky-glow"></div>
+            
+            <!-- Franky Star and spark overlays -->
+            <div class="franky-star" aria-hidden="true"></div>
+            <div class="franky-spark spark-1" aria-hidden="true"></div>
+            <div class="franky-spark spark-2" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-cyan" id="franky-tag">Iron Man</span>
+          <h2 id="franky-title" class="text-gradient-cyan">FRANKY</h2>
+          <p class="description-text" id="franky-desc">
+            The shipwright of the crew, a cola-powered cyborg who built the Thousand Sunny. Wielder of devastating mechanical weapons and carrying a bounty of 394,000,000 Berries.
+          </p>
+          <a href="#section-brook" class="scroll-down-btn btn-cyan" aria-label="Scroll down to Brook">
+            <span>Next: Brook</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Brook Section -->
+    <section id="section-brook" class="section-wrapper" aria-labelledby="brook-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="brook-poster-box">
+          <div class="poster-frame">
+            <img src="assets/9.jpg" 
+                 alt="Wanted poster of Brook Soul King" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow brook-glow"></div>
+            
+            <!-- Musical notes and soul details for Brook -->
+            <div class="musical-note note-1" aria-hidden="true">&#9835;</div>
+            <div class="musical-note note-2" aria-hidden="true">&#9834;</div>
+            <div class="soul-ghost" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-magenta" id="brook-tag">Soul King</span>
+          <h2 id="brook-title" class="text-gradient-magenta">BROOK</h2>
+          <p class="description-text" id="brook-desc">
+            The crew's musician and swordsman, a living skeleton who ate the Yomi Yomi no Mi. Wielder of the Soul Solid cane sword and ice-infused soul powers, carrying a bounty of 383,000,000 Berries.
+          </p>
+          <a href="#section-jinbe" class="scroll-down-btn btn-magenta" aria-label="Scroll down to Jinbe">
+            <span>Next: Jinbe</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Jinbe Section -->
+    <section id="section-jinbe" class="section-wrapper" aria-labelledby="jinbe-title">
+      <div class="hero-grid">
+        <div class="poster-container reveal" id="jinbe-poster-box">
+          <div class="poster-frame">
+            <img src="assets/10.jpg" 
+                 alt="Wanted poster of Jinbe First Son of the Sea" 
+                 class="poster-img"
+                 width="1000" 
+                 height="1778"
+                 loading="lazy">
+            <div class="poster-glow jinbe-glow"></div>
+            
+            <!-- Water ripples for Jinbe -->
+            <div class="water-ripple ripple-1" aria-hidden="true"></div>
+            <div class="water-ripple ripple-2" aria-hidden="true"></div>
+          </div>
+        </div>
+        
+        <div class="content-box reveal">
+          <span class="category-tag tag-blue" id="jinbe-tag">First Son of the Sea</span>
+          <h2 id="jinbe-title" class="text-gradient-blue">JINBE</h2>
+          <p class="description-text" id="jinbe-desc">
+            The helmsman of the Thousand Sunny, a master of Fish-Man Karate and former Warlord of the Sea. An honorable warrior representing the legacy of Fisher Tiger with a bounty of 1,100,000,000 Berries.
+          </p>
+          <a href="#section-blast" class="scroll-down-btn btn-blue" aria-label="Trigger cosmic blast transition">
+            <span>Trigger Blast</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+              <polyline points="19 12 12 19 5 12"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. STRAW HAT PIRATES Blast Transition Section -->
+    <section id="section-blast" class="blast-section" aria-label="Cosmic energy transition">
+      <div class="blast-overlay" id="blast-flash" aria-hidden="true"></div>
+      <div class="blast-container">
+        <img src="assets/LUFFY BLAST.jpg" 
+             alt="Explosive purple and white cosmic energy blast" 
+             class="cosmic-blast-img"
+             id="cosmic-blast-img"
+             width="1024" 
+             height="640" 
+             loading="lazy">
+        <div class="blast-text reveal" id="blast-title">
+          <h2 class="text-gradient-blue">STRAW HAT PIRAT</h2>
+          <h2 class="text-gradient-red">YOUR FRIEND MONKEY D.LUFFY</h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Straw Hat Pirates Collage Section -->
+    <section id="section-collage" class="section-wrapper" aria-labelledby="collage-title">
+      <div class="collage-layout">
+        <div class="collage-header reveal">
+          <span class="category-tag tag-purple" id="crew-tag">The Crew</span>
+          <h2 id="collage-title" class="text-gradient-purple-white">THE STRAW HAT ALLIANCE</h2>
+          <p id="crew-desc">Luffy, Zoro, Nami, Usopp, Sanji, Chopper, Robin, Franky, Brook, and Jinbe.</p>
+        </div>
+
+        <div class="collage-display-container reveal">
+          <!-- Billowing clouds behind collage -->
+          <div class="billowing-cloud cloud-1" aria-hidden="true"></div>
+          <div class="billowing-cloud cloud-2" aria-hidden="true"></div>
+          
+          <div class="collage-img-frame">
+            <img src="assets/LAST IMA.jpg" 
+                 alt="Collage of the One Piece Straw Hat Pirates in dark billing clouds" 
+                 class="collage-img"
+                 width="1024" 
+                 height="640" 
+                 loading="lazy">
+            <div class="collage-vignette"></div>
+          </div>
+        </div>
+
+        <footer class="collage-footer reveal">
+          <span class="footer-note">&copy; 2026 YOUR SPIDYY </span>
+          <div class="social-links">
+            <a href="#section-luffy" class="footer-link">Luffy</a>
+            <a href="#section-zoro" class="footer-link">Zoro</a>
+            <a href="#section-collage" class="footer-link">Top</a>
+          </div>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
