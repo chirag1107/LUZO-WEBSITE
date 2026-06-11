@@ -1,0 +1,15 @@
+{
+  "name": "luzo-backend",
+  "version": "1.0.0",
+  "description": "Express backend serving data and static assets for Luzo Chronicles",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "luzo-web": "file:.."
+  },
+  "private": true
+}
